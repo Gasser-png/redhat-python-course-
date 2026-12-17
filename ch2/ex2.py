@@ -1,6 +1,5 @@
 lucky_num = input("Enter your lucky number: ")
 
-# Remove a leading '+' or '-' to handle negative numbers properly
 clean_num = lucky_num.lstrip("+-")
 
 if clean_num.isdigit() and lucky_num not in ("+", "-"):
